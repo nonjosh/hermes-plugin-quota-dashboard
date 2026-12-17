@@ -1,0 +1,15 @@
+{
+  "name": "quota-dashboard",
+  "label": "Quota",
+  "description": "OpenCode Go, Antigravity and Grok quota usage at a glance.",
+  "icon": "BarChart3",
+  "version": "1.0.0",
+  "tab": {
+    "path": "/quota",
+    "position": "after:models"
+  },
+  "slots": ["sidebar"],
+  "entry": "dist/index.js",
+  "css": "dist/style.css",
+  "api": "plugin_api.py"
+}

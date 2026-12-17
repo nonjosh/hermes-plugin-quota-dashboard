@@ -1,0 +1,4 @@
+name: quota-dashboard
+version: 1.0.0
+description: "Adds a Model & Provider Quotas page and sidebar quota card to the Hermes dashboard, using the same OpenCode Go, Antigravity and Grok quota sources as /usage."
+author: "local"
